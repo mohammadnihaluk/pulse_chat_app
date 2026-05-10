@@ -1,0 +1,1201 @@
+message,category
+Hi,greeting
+Hello there,greeting
+Hey!,greeting
+Good morning,greeting
+Good evening,greeting
+Good afternoon,greeting
+Hi how are you?,greeting
+Hello how's it going?,greeting
+Hey what's up?,greeting
+Nice to see you,greeting
+Hi there,greeting
+Hello friend,greeting
+Hey how have you been?,greeting
+Good morning hope you're well,greeting
+Hello hope you're doing great,greeting
+Hey good to hear from you,greeting
+Hi hope your day is good,greeting
+Hello again,greeting
+Hey long time no see,greeting
+Hi what's new?,greeting
+Hello buddy,greeting
+Hey good morning,greeting
+Hi good evening,greeting
+Hello nice to meet you,greeting
+Hey how's your day?,greeting
+Hi hope you're doing okay,greeting
+Hello how are things?,greeting
+Hey how's life?,greeting
+Hi how's everything?,greeting
+Hello hope you're having a good day,greeting
+Hi everyone,greeting
+Hello all,greeting
+Hey stranger,greeting
+Good to see you,greeting
+Hi hope all is well,greeting
+Hello there friend,greeting
+Hey hi,greeting
+Morning!,greeting
+Evening!,greeting
+Hi hope youre good,greeting
+Hello how do you do,greeting
+Hey welcome back,greeting
+Hi nice to meet you,greeting
+Hello good day,greeting
+Hey greetings,greeting
+Hi hello,greeting
+Hello hey,greeting
+Hey there,greeting
+Hi good day,greeting
+Hello good morning,greeting
+Hey good evening,greeting
+Hi greetings,greeting
+Hello whats up,greeting
+Hey how are things,greeting
+Hi how goes it,greeting
+Hello hope all good,greeting
+Hey good afternoon,greeting
+Hi afternoon,greeting
+Hello hi,greeting
+Hey morning,greeting
+Hi hey there,greeting
+Hello hope youre well,greeting
+Hey hope youre good,greeting
+Hi welcome,greeting
+Hello stranger,greeting
+Hey nice to see you again,greeting
+Hi good to see you,greeting
+Hello good to hear from you,greeting
+Hey hope your day is great,greeting
+Hi hope things are well,greeting
+Hello hope everything is fine,greeting
+Hey hello there,greeting
+Hi hello friend,greeting
+Hello hey there,greeting
+Hey hi there,greeting
+Hi hope you had a good day,greeting
+Hello hope you are well,greeting
+Hey hope all is well,greeting
+Hi good morning to you,greeting
+Hello good evening to you,greeting
+Hey good afternoon to you,greeting
+Hi there friend,greeting
+Hello there buddy,greeting
+Hey there friend,greeting
+Hi buddy,greeting
+Hey friend,greeting
+Hi pal,greeting
+Hello pal,greeting
+Hey pal,greeting
+Hi mate,greeting
+Hello mate,greeting
+Hey mate,greeting
+Hi dude,greeting
+Hello dude,greeting
+Hey dude,greeting
+Greetings!,greeting
+Hello greetings,greeting
+Hi salutations,greeting
+Hello and welcome,greeting
+Hey and welcome,greeting
+Just chilling right now,casual_chat
+I'm watching a movie,casual_chat
+Today feels relaxing,casual_chat
+Just listening to music,casual_chat
+Nothing much happening today,casual_chat
+I'm feeling bored today,casual_chat
+Just relaxing at home,casual_chat
+Thinking about going outside,casual_chat
+The weather is nice today,casual_chat
+I'm enjoying the evening,casual_chat
+Just scrolling through my phone,casual_chat
+Today has been pretty calm,casual_chat
+I'm just resting today,casual_chat
+Listening to some good music,casual_chat
+Watching a TV series,casual_chat
+Just having some coffee,casual_chat
+Feeling lazy today,casual_chat
+The day went pretty well,casual_chat
+Just taking a break,casual_chat
+Today feels peaceful,casual_chat
+Not doing much,casual_chat
+Just hanging out,casual_chat
+Having a lazy day,casual_chat
+Pretty quiet day,casual_chat
+Just browsing the internet,casual_chat
+Killing time,casual_chat
+Nothing special going on,casual_chat
+Just sitting here,casual_chat
+Having a slow day,casual_chat
+Taking it easy today,casual_chat
+Just vibing,casual_chat
+Chilling at home,casual_chat
+Not much going on,casual_chat
+Just relaxing,casual_chat
+Day off today,casual_chat
+Enjoying the downtime,casual_chat
+Just unwinding,casual_chat
+Having a calm evening,casual_chat
+Nothing to do,casual_chat
+Just passing time,casual_chat
+Pretty relaxed right now,casual_chat
+Taking a lazy day,casual_chat
+Just at home,casual_chat
+Enjoying some quiet time,casual_chat
+Having a lazy afternoon,casual_chat
+Just resting,casual_chat
+Not busy at all,casual_chat
+Just enjoying the day,casual_chat
+Having a slow afternoon,casual_chat
+Pretty chill day,casual_chat
+Just loafing around,casual_chat
+Doing nothing in particular,casual_chat
+Just kicking back,casual_chat
+Having a relaxed day,casual_chat
+Taking things easy,casual_chat
+Just at home relaxing,casual_chat
+Enjoying my free time,casual_chat
+Having a peaceful day,casual_chat
+Just lounging,casual_chat
+Not doing anything special,casual_chat
+Just relaxing on the couch,casual_chat
+Having a lazy morning,casual_chat
+Enjoying the calm,casual_chat
+Just staying in,casual_chat
+Having a quiet day,casual_chat
+Pretty laid back,casual_chat
+Just hanging at home,casual_chat
+Taking the day off,casual_chat
+Having a chill evening,casual_chat
+Just relaxing today,casual_chat
+Enjoying a slow day,casual_chat
+Having nothing to do,casual_chat
+Just taking it slow,casual_chat
+Pretty mellow,casual_chat
+Just at home today,casual_chat
+Having a lazy evening,casual_chat
+Enjoying the peace,casual_chat
+Just resting up,casual_chat
+Not much on today,casual_chat
+Just relaxing and watching,casual_chat
+Having a calm day,casual_chat
+Taking a rest,casual_chat
+Just staying home,casual_chat
+Having a slow evening,casual_chat
+Enjoying my day off,casual_chat
+Just chilling out,casual_chat
+Doing nothing much,casual_chat
+Just relaxing with a book,casual_chat
+Having a peaceful evening,casual_chat
+Enjoying some rest,casual_chat
+Just taking time off,casual_chat
+Having a chill day,casual_chat
+Pretty relaxed,casual_chat
+Just at home doing nothing,casual_chat
+Having a quiet evening,casual_chat
+Enjoying the break,casual_chat
+Just unwinding at home,casual_chat
+Having a calm afternoon,casual_chat
+Taking it easy at home,casual_chat
+Just relaxing and listening,casual_chat
+Where are you right now?,question
+How was your day?,question
+Did you eat lunch?,question
+What are your plans today?,question
+Are you free now?,question
+Did you finish your work?,question
+What time did you wake up?,question
+How are you feeling today?,question
+Did you watch the match?,question
+What are you listening to?,question
+Where did you go today?,question
+Are you coming tonight?,question
+Did you sleep well?,question
+What movie are you watching?,question
+What are you reading?,question
+Did you complete your task?,question
+How is the weather there?,question
+Are you busy today?,question
+What did you eat today?,question
+When will you be free?,question
+Do you have plans tomorrow?,question
+Have you eaten?,question
+What are you up to?,question
+Can you talk now?,question
+Are you home?,question
+Did you get my message?,question
+What do you think?,question
+How is everything?,question
+Are you available later?,question
+What time is it there?,question
+Did you see that?,question
+Do you want to meet?,question
+Have you finished?,question
+What's your plan?,question
+Are you okay?,question
+How was the meeting?,question
+Did you hear the news?,question
+What's going on?,question
+Can we talk?,question
+Are you coming?,question
+What do you want to do?,question
+Have you left yet?,question
+How long will you be?,question
+Do you need help?,question
+What's the matter?,question
+Are you feeling better?,question
+Did you call them?,question
+What happened?,question
+How did it go?,question
+Are you sure?,question
+What time are you leaving?,question
+Do you have a minute?,question
+Have you tried it?,question
+What's wrong?,question
+Are you still there?,question
+How come?,question
+Did you find it?,question
+What's the plan?,question
+Are you ready?,question
+Can you help me?,question
+Have you seen it?,question
+What's up with that?,question
+Do you know?,question
+How was your weekend?,question
+Did you get the file?,question
+What do you mean?,question
+Are you coming or not?,question
+Have you decided?,question
+What's the status?,question
+Do you agree?,question
+How are things going?,question
+Did you reply?,question
+What's your opinion?,question
+Are you working today?,question
+Have you eaten yet?,question
+Can you do it?,question
+What's the time?,question
+Do you remember?,question
+How's work?,question
+Did you check?,question
+What's next?,question
+Are you free tomorrow?,question
+Have you started?,question
+Do you have time?,question
+What's happening?,question
+How's it going?,question
+Did you get home?,question
+Are you there?,question
+What do you need?,question
+Have you been there?,question
+Do you understand?,question
+How's your day?,question
+What's the deal?,question
+Are you done?,question
+Did you make it?,question
+Can I ask you something?,question
+What's your take?,question
+Have you heard?,question
+Do you mind?,question
+How are you doing?,question
+I just woke up,personal_update
+I finished my work,personal_update
+I just reached home,personal_update
+I'm feeling tired today,personal_update
+I'm very happy today,personal_update
+I had a long day,personal_update
+I went to the gym today,personal_update
+I just had lunch,personal_update
+I'm cooking dinner right now,personal_update
+I had a productive day,personal_update
+I'm feeling relaxed now,personal_update
+I completed my project today,personal_update
+I just finished dinner,personal_update
+I'm heading to bed,personal_update
+I had a busy morning,personal_update
+I'm taking a break now,personal_update
+I just got back from work,personal_update
+I cleaned my room today,personal_update
+I went for a walk,personal_update
+I just got up,personal_update
+I'm about to leave,personal_update
+I finished my workout,personal_update
+I had a great day,personal_update
+I'm going to sleep soon,personal_update
+I just had breakfast,personal_update
+I'm feeling good today,personal_update
+I ran some errands,personal_update
+I'm done with work,personal_update
+I had a meeting today,personal_update
+I'm on my way home,personal_update
+I just got back,personal_update
+I'm feeling sleepy,personal_update
+I had coffee this morning,personal_update
+I'm free now,personal_update
+I finished reading,personal_update
+I went shopping today,personal_update
+I'm at the gym,personal_update
+I had a nap,personal_update
+I'm cooking now,personal_update
+I just finished a call,personal_update
+I'm leaving in a bit,personal_update
+I had a nice evening,personal_update
+I'm in bed,personal_update
+I completed the assignment,personal_update
+I'm having lunch,personal_update
+I went to the park,personal_update
+I'm done for the day,personal_update
+I just got to the office,personal_update
+I'm feeling better,personal_update
+I had a short day,personal_update
+I'm watching a show,personal_update
+I finished the report,personal_update
+I'm about to eat,personal_update
+I had a lazy morning,personal_update
+I'm at home,personal_update
+I just sent the email,personal_update
+I'm getting ready,personal_update
+I had a quick meeting,personal_update
+I'm resting,personal_update
+I went for a run,personal_update
+I'm having dinner,personal_update
+I had an early start,personal_update
+I'm almost done,personal_update
+I just received the package,personal_update
+I'm packing up,personal_update
+I had a late night,personal_update
+I'm off work,personal_update
+I finished cooking,personal_update
+I'm on break,personal_update
+I had a busy day,personal_update
+I'm in the car,personal_update
+I just landed,personal_update
+I'm waiting for the bus,personal_update
+I had lunch with a friend,personal_update
+I'm at the cafe,personal_update
+I completed the task,personal_update
+I'm drinking tea,personal_update
+I had a doctor appointment,personal_update
+I'm at the library,personal_update
+I just paid the bills,personal_update
+I'm doing laundry,personal_update
+I had a family dinner,personal_update
+I'm at the mall,personal_update
+I finished the course,personal_update
+I'm taking a nap,personal_update
+I had a workout,personal_update
+I'm in a meeting,personal_update
+I just booked the tickets,personal_update
+I'm walking the dog,personal_update
+I had a video call,personal_update
+I'm at the airport,personal_update
+I completed the application,personal_update
+I'm having coffee,personal_update
+I had a long meeting,personal_update
+I'm on the train,personal_update
+I just fixed the bug,personal_update
+I'm studying,personal_update
+I had a presentation,personal_update
+I'm at the restaurant,personal_update
+I finished the book,personal_update
+My dad called me earlier,family
+I am visiting my parents this weekend,family
+My sister just arrived,family
+My brother is coming home,family
+Mom made dinner today,family
+Dad asked about you,family
+My parents are traveling,family
+I miss my family,family
+I spoke with my cousin today,family
+My uncle is visiting,family
+Grandma called today,family
+I'm going to see my family,family
+Family dinner tonight,family
+My mom is cooking my favorite food,family
+Dad is working late,family
+My sister got a new job,family
+My brother is studying,family
+Family gathering tomorrow,family
+We are planning a family trip,family
+I met my friend today,family
+Mom needs help with something,family
+Dad fixed the car,family
+My sister is getting married,family
+My brother has an exam,family
+Grandpa is coming over,family
+Family reunion next month,family
+My mom said hello,family
+Dad is at the hospital,family
+My cousin is visiting,family
+We had a family video call,family
+My sister sent photos,family
+My brother got his license,family
+Mom is at the store,family
+Dad is cooking tonight,family
+My aunt is in town,family
+Family brunch on Sunday,family
+My nephew is growing fast,family
+Grandma made cookies,family
+My sister is pregnant,family
+My brother joined the army,family
+Mom and Dad are fine,family
+We are having family over,family
+My cousin got engaged,family
+My niece started school,family
+Dad retired last year,family
+Mom is learning to drive,family
+My sister moved to another city,family
+My brother got a puppy,family
+Family game night,family
+Grandpa told stories,family
+My mom is in the garden,family
+Dad is watching the game,family
+My cousin is getting married,family
+We are going to see grandparents,family
+My sister is coming for the holidays,family
+My brother is graduating,family
+Mom is making cake,family
+Dad is building something,family
+My aunt invited us,family
+Family photos next week,family
+My nephew is so cute,family
+Grandma is feeling better,family
+My sister bought a house,family
+My brother is traveling,family
+Mom is at the doctor,family
+Dad is playing golf,family
+My cousin had a baby,family
+We are celebrating Dad's birthday,family
+My niece is dancing,family
+Grandpa is in good health,family
+My sister is a doctor now,family
+My brother is getting married,family
+Mom is knitting,family
+Dad is reading,family
+My aunt is staying with us,family
+Family lunch on Saturday,family
+My nephew loves sports,family
+Grandma is coming to visit,family
+My sister lives abroad,family
+My brother is in college,family
+Mom is baking bread,family
+Dad is fixing the roof,family
+My cousin is a lawyer,family
+We are planning Mom's birthday,family
+My niece is singing,family
+Grandpa is turning eighty,family
+My sister has two kids,family
+My brother works from home,family
+Mom is at the gym,family
+Dad is gardening,family
+My aunt is a teacher,family
+Family trip to the beach,family
+My nephew is in school,family
+Grandma is coming for dinner,family
+My sister is a teacher,family
+My brother is an engineer,family
+Mom is watching a series,family
+Dad is at a meeting,family
+My cousin is visiting from abroad,family
+We had family lunch,family
+Going out with friends tonight,friends
+My friend just called me,friends
+I miss hanging out with friends,friends
+My friends are planning a trip,friends
+I talked to my best friend,friends
+Friends are coming over,friends
+Meeting friends this evening,friends
+My friend shared good news,friends
+I helped a friend today,friends
+My friend got a new job,friends
+Went out with friends yesterday,friends
+My friend is getting married,friends
+Friends invited me to a party,friends
+I met an old friend today,friends
+My friend is moving away,friends
+Had lunch with a friend,friends
+My friends threw me a party,friends
+I'm meeting my friend later,friends
+My friend needs advice,friends
+Friends are at the bar,friends
+I called my friend,friends
+My friend had a baby,friends
+Going to a friend's wedding,friends
+My friends are awesome,friends
+I made a new friend,friends
+My friend is sick,friends
+Friends and I are going hiking,friends
+I visited my friend,friends
+My friend got engaged,friends
+Friends are coming to visit,friends
+I'm catching up with a friend,friends
+My friend lives nearby,friends
+Had coffee with friends,friends
+My friend is traveling,friends
+Friends are watching the game,friends
+I'm helping a friend move,friends
+My friend started a business,friends
+Going to a friend's house,friends
+My friends are so supportive,friends
+I texted my friend,friends
+My friend is in town,friends
+Friends are having a reunion,friends
+I'm meeting old friends,friends
+My friend is a great cook,friends
+Friends suggested a restaurant,friends
+I'm going to a friend's party,friends
+My friend won an award,friends
+Had dinner with friends,friends
+My friend is studying abroad,friends
+Friends are planning a surprise,friends
+I'm supporting my friend,friends
+My friend is going through a lot,friends
+Going to the movies with friends,friends
+My friends are the best,friends
+I ran into a friend,friends
+My friend is getting a dog,friends
+Friends are at the concert,friends
+I'm visiting a friend,friends
+My friend is a musician,friends
+Friends are coming for the weekend,friends
+I'm celebrating with friends,friends
+My friend is really talented,friends
+Had a great time with friends,friends
+My friend is writing a book,friends
+Friends are going to the beach,friends
+I'm meeting a friend for brunch,friends
+My friend is an artist,friends
+Friends are organizing a trip,friends
+I'm going to a friend's graduation,friends
+My friend is a doctor,friends
+Friends are having a picnic,friends
+I'm helping my friend study,friends
+My friend is a chef,friends
+Friends are at the game,friends
+I'm going to a friend's birthday,friends
+My friend is moving to a new place,friends
+Friends are doing a marathon,friends
+I'm meeting friends for drinks,friends
+My friend is a photographer,friends
+Friends are going camping,friends
+I'm visiting friends in another city,friends
+My friend is a teacher,friends
+Friends are having a barbecue,friends
+I'm going to a friend's baby shower,friends
+My friend is a designer,friends
+Friends are at the festival,friends
+I'm meeting a friend at the gym,friends
+My friend is a pilot,friends
+Friends are going skiing,friends
+I'm going to a friend's housewarming,friends
+My friend is a lawyer,friends
+Friends are having a potluck,friends
+I'm meeting friends for lunch,friends
+My friend is an engineer,friends
+Friends are at the club,friends
+I'm going to a friend's concert,friends
+My friend is a nurse,friends
+Friends are planning a road trip,friends
+I'm meeting a friend for coffee,friends
+My friend is a writer,friends
+Let's meet tomorrow,social_plan
+Want to grab coffee?,social_plan
+Let's go out tonight,social_plan
+We should watch a movie,social_plan
+Let's plan a trip,social_plan
+Want to meet this weekend?,social_plan
+Let's have dinner together,social_plan
+We should hang out,social_plan
+Let's meet at the cafe,social_plan
+Want to go for a walk?,social_plan
+We should get together,social_plan
+Let's do something fun,social_plan
+Want to catch up soon?,social_plan
+Let's go to the movies,social_plan
+We should go for lunch,social_plan
+Let's meet for brunch,social_plan
+Want to go out this Friday?,social_plan
+Let's plan something,social_plan
+We should meet up,social_plan
+Let's grab a drink,social_plan
+Want to have coffee sometime?,social_plan
+Let's go for dinner,social_plan
+We should plan a weekend,social_plan
+Let's meet next week,social_plan
+Want to go hiking?,social_plan
+Let's do lunch,social_plan
+We should go to the beach,social_plan
+Let's meet in the park,social_plan
+Want to see a show?,social_plan
+Let's go to a concert,social_plan
+We should have a party,social_plan
+Let's meet for lunch,social_plan
+Want to go swimming?,social_plan
+Let's plan a picnic,social_plan
+We should go camping,social_plan
+Let's meet at the mall,social_plan
+Want to go to the gym together?,social_plan
+Let's go shopping,social_plan
+We should try that new place,social_plan
+Let's meet downtown,social_plan
+Want to go for a run?,social_plan
+Let's have a game night,social_plan
+We should go to the museum,social_plan
+Let's meet for coffee,social_plan
+Want to go bowling?,social_plan
+Let's plan a barbecue,social_plan
+We should go to the zoo,social_plan
+Let's meet at the bar,social_plan
+Want to go skating?,social_plan
+Let's go to the beach,social_plan
+We should have a movie night,social_plan
+Let's meet this evening,social_plan
+Want to go to a concert?,social_plan
+Let's plan a road trip,social_plan
+We should go to a game,social_plan
+Let's meet for drinks,social_plan
+Want to go dancing?,social_plan
+Let's have a picnic,social_plan
+We should go to the fair,social_plan
+Let's meet at the restaurant,social_plan
+Want to go to the park?,social_plan
+Let's go to a show,social_plan
+We should go kayaking,social_plan
+Let's meet at noon,social_plan
+Want to go to the museum?,social_plan
+Let's plan a party,social_plan
+We should go skiing,social_plan
+Let's meet in the morning,social_plan
+Want to go for a bike ride?,social_plan
+Let's go to the gym,social_plan
+We should go to the theater,social_plan
+Let's meet later,social_plan
+Want to go to the lake?,social_plan
+Let's have brunch,social_plan
+We should go to the festival,social_plan
+Let's meet tomorrow evening,social_plan
+Want to go to the club?,social_plan
+Let's go to the pool,social_plan
+We should go to the carnival,social_plan
+Let's meet this Saturday,social_plan
+Want to go to the spa?,social_plan
+Let's plan a dinner,social_plan
+We should go to the aquarium,social_plan
+Let's meet next Saturday,social_plan
+Want to go to the market?,social_plan
+Let's go to the fair,social_plan
+We should go to the vineyard,social_plan
+Let's meet on Sunday,social_plan
+Want to go to the farm?,social_plan
+Let's have a barbecue,social_plan
+We should go to the botanical garden,social_plan
+Let's meet next Sunday,social_plan
+Want to go to the pier?,social_plan
+Let's go to the pier,social_plan
+We should go to the observatory,social_plan
+Let's meet in the afternoon,social_plan
+Want to go to the arcade?,social_plan
+Let's plan a hike,social_plan
+We should go to the water park,social_plan
+Let's meet this Friday,social_plan
+I'm making pasta tonight,food
+Lunch was delicious,food
+I love pizza,food
+I'm craving something sweet,food
+I had coffee today,food
+Dinner was amazing,food
+Let's order food,food
+I'm cooking rice,food
+I had a great meal,food
+That restaurant was good,food
+I'm hungry,food
+I'm baking a cake,food
+We had Indian food,food
+I'm trying a new recipe,food
+Breakfast was good,food
+I'm ordering takeout,food
+I had sushi for lunch,food
+I'm making soup,food
+Dinner is ready,food
+I'm going to a restaurant,food
+I had a sandwich,food
+I'm cooking chicken,food
+Lunch was good,food
+I'm having a snack,food
+I had tacos,food
+I'm making salad,food
+I'm starving,food
+I'm going for brunch,food
+I had noodles,food
+I'm cooking curry,food
+That was tasty,food
+I'm getting coffee,food
+I had a burger,food
+I'm making stir fry,food
+Food was great,food
+I'm having dessert,food
+I had Thai food,food
+I'm cooking lasagna,food
+I need to eat,food
+I'm going to the cafe,food
+I had Mexican food,food
+I'm making tacos,food
+Lunch was okay,food
+I'm having lunch now,food
+I had Korean food,food
+I'm cooking fish,food
+Dinner was good,food
+I'm trying that new place,food
+I had Vietnamese food,food
+I'm making burgers,food
+I'm full,food
+I'm going to the bakery,food
+I had Greek food,food
+I'm cooking steak,food
+Breakfast was great,food
+I'm having dinner later,food
+I had Mediterranean food,food
+I'm making pancakes,food
+That place was nice,food
+I'm getting ice cream,food
+I had Italian food,food
+I'm cooking eggs,food
+I skipped lunch,food
+I'm going to order pizza,food
+I had Chinese food,food
+I'm making oatmeal,food
+Dinner was okay,food
+I'm having a coffee,food
+I had Japanese food,food
+I'm cooking vegetables,food
+Lunch was amazing,food
+I'm trying a new cafe,food
+I had French food,food
+I'm making smoothie,food
+I had a big meal,food
+I'm going for dinner,food
+I had Spanish food,food
+I'm cooking quinoa,food
+Breakfast was delicious,food
+I'm having breakfast,food
+I had a salad,food
+I'm making waffles,food
+I need coffee,food
+I'm getting lunch,food
+I had a wrap,food
+I'm cooking lentils,food
+That cake was good,food
+I'm going to cook,food
+I had a burrito,food
+I'm making hummus,food
+I had too much,food
+I had a kebab,food
+I'm cooking beans,food
+Food was okay,food
+I'm trying street food,food
+I had ramen,food
+I'm making guacamole,food
+Lunch was heavy,food
+I'm going for lunch,food
+I had dumplings,food
+I'm feeling tired,health
+I have a headache,health
+Trying to stay healthy,health
+I went to the gym,health
+Feeling much better today,health
+I'm drinking more water,health
+Need to get more sleep,health
+I'm feeling sick today,health
+Trying to exercise daily,health
+I'm feeling under the weather,health
+I have a cold,health
+I need to rest,health
+I'm taking vitamins,health
+I had a good workout,health
+I'm feeling exhausted,health
+I'm going to the doctor,health
+I'm trying to eat healthy,health
+I slept well last night,health
+I have a fever,health
+I need to see a doctor,health
+I'm cutting down on sugar,health
+I feel better now,health
+I have back pain,health
+I'm recovering,health
+I'm taking medicine,health
+I have a sore throat,health
+I'm getting better,health
+I'm on medication,health
+I did yoga today,health
+I have stomach pain,health
+I need to exercise more,health
+I'm watching my diet,health
+I feel great today,health
+I have allergies,health
+I'm feeling weak,health
+I'm getting enough sleep,health
+I cycled to work,health
+I have a cough,health
+I'm taking care of myself,health
+I'm avoiding junk food,health
+I feel energized,health
+I have muscle pain,health
+I need to hydrate,health
+I'm eating more vegetables,health
+I swam today,health
+I have joint pain,health
+I'm feeling dizzy,health
+I'm reducing stress,health
+I feel healthy,health
+I have eye strain,health
+I'm going to the gym tomorrow,health
+I'm drinking less caffeine,health
+I did pilates,health
+I have a migraine,health
+I need to lose weight,health
+I'm sleeping early,health
+I feel fit,health
+I have sinus issues,health
+I'm feeling nauseous,health
+I'm doing cardio,health
+I went hiking,health
+I have knee pain,health
+I'm taking a sick day,health
+I'm stretching daily,health
+I feel refreshed,health
+I have chest pain,health
+I need to relax,health
+I'm eating balanced meals,health
+I did strength training,health
+I have ear pain,health
+I'm feeling anxious,health
+I'm avoiding alcohol,health
+I feel strong,health
+I have skin issues,health
+I'm going for a checkup,health
+I'm taking probiotics,health
+I went to the pool,health
+I have toothache,health
+I need to quit smoking,health
+I'm meditating,health
+I feel calm,health
+I have insomnia,health
+I'm feeling stressed,health
+I'm getting fresh air,health
+I did a long run,health
+I have fatigue,health
+I'm taking a break for my health,health
+I'm eating less salt,health
+I feel motivated,health
+I have bloating,health
+I need to build muscle,health
+I'm drinking green tea,health
+I have acid reflux,health
+I'm feeling lethargic,health
+I'm taking fish oil,health
+I feel flexible,health
+I have high blood pressure,health
+I'm going to a specialist,health
+I'm avoiding processed food,health
+I did stretching,health
+Watching a movie tonight,entertainment
+I started a new series,entertainment
+Listening to music,entertainment
+That movie was great,entertainment
+Playing a game now,entertainment
+Watching Netflix,entertainment
+That show is amazing,entertainment
+Just finished a movie,entertainment
+Listening to podcasts,entertainment
+Watching YouTube,entertainment
+I'm binge watching,entertainment
+That series is good,entertainment
+Playing video games,entertainment
+Watching a documentary,entertainment
+Listening to an audiobook,entertainment
+Going to the cinema,entertainment
+Playing board games,entertainment
+Watching sports,entertainment
+That concert was awesome,entertainment
+Just started a new show,entertainment
+Listening to a new album,entertainment
+Watching a comedy special,entertainment
+Playing chess,entertainment
+That play was good,entertainment
+Watching the game,entertainment
+Listening to jazz,entertainment
+Playing football,entertainment
+Going to a concert,entertainment
+Watching a thriller,entertainment
+Listening to rock,entertainment
+Playing tennis,entertainment
+That festival was fun,entertainment
+Watching anime,entertainment
+Listening to classical,entertainment
+Playing guitar,entertainment
+Going to the theater,entertainment
+Watching a drama,entertainment
+Listening to hip hop,entertainment
+Playing piano,entertainment
+That stand up was funny,entertainment
+Watching a romance,entertainment
+Listening to electronic,entertainment
+Playing cricket,entertainment
+Going to a game,entertainment
+Watching a horror film,entertainment
+Listening to folk,entertainment
+Playing basketball,entertainment
+That match was exciting,entertainment
+Watching a sci fi,entertainment
+Listening to R&B,entertainment
+Playing volleyball,entertainment
+Going to a show,entertainment
+Watching a comedy,entertainment
+Listening to pop,entertainment
+Playing badminton,entertainment
+That exhibition was interesting,entertainment
+Watching a musical,entertainment
+Listening to metal,entertainment
+Playing squash,entertainment
+Going to the opera,entertainment
+Watching a reality show,entertainment
+Listening to indie,entertainment
+Playing hockey,entertainment
+That ballet was beautiful,entertainment
+Watching a talk show,entertainment
+Listening to country,entertainment
+Playing golf,entertainment
+Going to the ballet,entertainment
+Watching a game show,entertainment
+Listening to reggae,entertainment
+Playing baseball,entertainment
+That circus was cool,entertainment
+Watching a news channel,entertainment
+Listening to blues,entertainment
+Playing rugby,entertainment
+Going to a festival,entertainment
+Watching a cooking show,entertainment
+Listening to soul,entertainment
+Playing table tennis,entertainment
+That parade was nice,entertainment
+Watching a travel show,entertainment
+Listening to punk,entertainment
+Playing pool,entertainment
+Going to a parade,entertainment
+Watching a nature documentary,entertainment
+Listening to latin,entertainment
+Playing darts,entertainment
+That carnival was fun,entertainment
+Watching a history show,entertainment
+Listening to world music,entertainment
+Playing cards,entertainment
+Going to the circus,entertainment
+Watching a crime series,entertainment
+Listening to ambient,entertainment
+Playing monopoly,entertainment
+That magic show was great,entertainment
+Watching a fantasy show,entertainment
+Listening to lo fi,entertainment
+Playing uno,entertainment
+Going to a magic show,entertainment
+Meeting at 3 PM,work
+I have a deadline today,work
+Working on a project,work
+I finished my task,work
+Need to send the report,work
+Client meeting today,work
+Preparing a presentation,work
+Busy with work,work
+Need to complete this task,work
+Working late tonight,work
+Meeting at 4 PM,work
+Send me the report by EOD,work
+Can we schedule a call about the project?,work
+Deadline is tomorrow need it ASAP,work
+Quick sync with the team at 3,work
+Office closed tomorrow,work
+Need the presentation by Friday,work
+I have a call in 10 mins,work
+Submitting the proposal today,work
+Team meeting at noon,work
+Working from home tomorrow,work
+Need to review the contract,work
+Conference call at 2,work
+Sending the invoice,work
+Project deadline next week,work
+Need your feedback on the draft,work
+Board meeting tomorrow,work
+Working on the budget,work
+Can we meet to discuss?,work
+Email me the details,work
+Quarterly review this Friday,work
+I'm off on leave,work
+Need to finish the report,work
+Stakeholder call at 5,work
+Working on the proposal,work
+Please share the slides,work
+Deadline extended to Monday,work
+I'm at the office,work
+Need to update the document,work
+Training session tomorrow,work
+Working on the design,work
+Send the file when ready,work
+Performance review next month,work
+I'm on a work trip,work
+Need to schedule a meeting,work
+Interview at 10 am,work
+Working on the code,work
+Please sign the document,work
+Budget meeting this week,work
+I'm working remotely,work
+Need to prepare the agenda,work
+Demo at 3 PM,work
+Working on the analysis,work
+Forward me the email,work
+Kickoff meeting Monday,work
+I'm in back to back meetings,work
+Need to follow up with the client,work
+Workshop on Tuesday,work
+Working on the strategy,work
+Please approve the request,work
+All hands meeting Friday,work
+I'm catching up on emails,work
+Need to reschedule the call,work
+One on one at 2,work
+Working on the roadmap,work
+Reply to the thread,work
+Standup at 9,work
+I'm preparing for the presentation,work
+Need to book the room,work
+Sprint planning tomorrow,work
+Working on the prototype,work
+CC me on that,work
+Retro on Thursday,work
+I'm waiting for approval,work
+Need to run the numbers,work
+Design review at 4,work
+Working on the documentation,work
+Please send the update,work
+Product launch next week,work
+I'm in a workshop,work
+Need to coordinate with the team,work
+Vendor meeting today,work
+Working on the timeline,work
+Loop me in,work
+Strategy session Wednesday,work
+I'm on a call,work
+Need to finalize the plan,work
+Review meeting at 11,work
+Working on the report,work
+Please confirm the time,work
+Deployment tomorrow,work
+I'm finishing up the task,work
+Need to escalate this,work
+Status update due Friday,work
+Working on the backend,work
+Reply ASAP on this,work
+Code review pending,work
+I'm debugging,work
+Need to onboard the new hire,work
+Training next week,work
+Call me immediately,urgent
+I need help right now,urgent
+This is urgent please respond,urgent
+Server is down urgent,urgent
+Please reply ASAP,urgent
+Critical issue occurred,urgent
+Need immediate assistance,urgent
+Emergency situation,urgent
+Respond quickly,urgent
+This needs urgent attention,urgent
+URGENT - reply immediately,urgent
+Emergency - need help now,urgent
+ASAP please!,urgent
+Critical issue - call me,urgent
+This is urgent!!!,urgent
+Need this right now,urgent
+Emergency meeting in 10 mins,urgent
+Critical deadline today,urgent
+Reply as soon as possible,urgent
+Urgent - system down,urgent
+Need you to call back now,urgent
+This cannot wait,urgent
+Urgent matter - please call,urgent
+Drop everything and call,urgent
+Critical - need your input now,urgent
+Emergency - call as soon as you see this,urgent
+ASAP - important,urgent
+Urgent - server crashed,urgent
+Need response immediately,urgent
+This is time sensitive,urgent
+Critical bug in production,urgent
+Emergency deployment needed,urgent
+Urgent - security issue,urgent
+Need your help urgently,urgent
+This is an emergency,urgent
+Reply now please,urgent
+Urgent request,urgent
+Critical situation,urgent
+Emergency contact needed,urgent
+Urgent - database down,urgent
+Need you now,urgent
+This needs to be fixed now,urgent
+Emergency - all hands,urgent
+Urgent - client escalation,urgent
+Critical - production down,urgent
+Need immediate action,urgent
+This is critical,urgent
+Urgent - payment failed,urgent
+Emergency - system breach,urgent
+Need to talk now,urgent
+This cannot wait until tomorrow,urgent
+Urgent - deadline moved up,urgent
+Critical - legal issue,urgent
+Emergency - someone call me,urgent
+Urgent - lost access,urgent
+Need approval now,urgent
+This is time critical,urgent
+Urgent - data loss,urgent
+Critical - service outage,urgent
+Emergency - outage,urgent
+Urgent - breach detected,urgent
+Need decision now,urgent
+This needs immediate attention,urgent
+Urgent - customer complaint,urgent
+Critical - compliance issue,urgent
+Emergency - evacuate,urgent
+Urgent - contract issue,urgent
+Need you to respond now,urgent
+This is pressing,urgent
+Urgent - budget override,urgent
+Critical - audit finding,urgent
+Emergency - safety issue,urgent
+Urgent - delivery failed,urgent
+Need signature now,urgent
+This is high priority,urgent
+Urgent - missed deadline,urgent
+Critical - risk identified,urgent
+Emergency - medical,urgent
+Urgent - refund request,urgent
+Need confirmation now,urgent
+This is top priority,urgent
+Urgent - order issue,urgent
+Critical - violation,urgent
+Emergency - accident,urgent
+Urgent - dispute,urgent
+Need resolution now,urgent
+This requires immediate action,urgent
+Urgent - complaint,urgent
+Critical - failure,urgent
+Emergency - breakdown,urgent
+Urgent - error in production,urgent
+Need fix now,urgent
+This is rush,urgent
+Urgent - bug reported,urgent
+Critical - downtime,urgent
+Emergency - incident,urgent
+Urgent - alert,urgent
+Need patch now,urgent
+This is priority one,urgent
+Urgent - escalation,urgent

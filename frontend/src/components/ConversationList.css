@@ -1,0 +1,102 @@
+.conversation-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.conversation-list-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: var(--text-muted);
+  padding: 2rem;
+  text-align: center;
+}
+
+.conversation-list-empty .material-icons {
+  font-size: 2.5rem;
+  opacity: 0.5;
+}
+
+.conversation-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  width: 100%;
+  color: var(--text-primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  margin: 2px 0.5rem;
+  transition: background 0.15s;
+}
+
+.conversation-item:hover {
+  background: var(--bg-hover);
+}
+
+.conversation-item.active {
+  background: var(--accent-muted);
+  color: var(--accent);
+}
+
+.conversation-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--bg-tertiary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.conversation-item .conversation-avatar .material-icons {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+}
+
+.conversation-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.conversation-item.active .conversation-avatar .material-icons {
+  color: var(--accent);
+}
+
+.conversation-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.125rem;
+}
+
+.conversation-name {
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+.conversation-meta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.conversation-item.active .conversation-meta {
+  color: var(--accent);
+  opacity: 0.9;
+}
